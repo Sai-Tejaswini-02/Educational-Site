@@ -1,0 +1,307 @@
+/* Main Hero Section */
+
+.hero-container {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #f0fdf9,
+    #e6fffb
+  );
+
+  padding: 70px 8%;
+  text-align: center;
+}
+
+
+/* Heading */
+
+.hero-container h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #004d46;
+
+  margin-bottom: 25px;
+}
+
+
+.hero-container > p {
+  max-width: 900px;
+
+  margin: 0 auto 50px;
+
+  font-size: 1.15rem;
+  line-height: 1.9;
+
+  color: #375b56;
+}
+
+
+/* Apply Button */
+
+.hero-container > button {
+  margin-top: 30px;
+
+  padding: 15px 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00695c,
+    #00897b
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  border: none;
+  border-radius: 40px;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+
+.hero-container > button:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 12px 25px rgba(0, 105, 92, 0.35);
+}
+
+
+/* Campus Section */
+
+.campus-container {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(320px, 1fr)
+  );
+
+  gap: 35px;
+
+  margin-bottom: 40px;
+}
+
+
+/* Campus Card */
+
+.campus-card {
+  background: rgba(255,255,255,0.85);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  box-shadow: 
+    0 12px 30px rgba(0,0,0,0.08);
+
+  transition: 0.4s ease;
+}
+
+
+.campus-card:hover {
+  transform: translateY(-12px);
+}
+
+
+.campus-image {
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+
+.campus-card:hover .campus-image {
+  transform: scale(1.08);
+}
+
+
+.campus-card h2 {
+  font-size: 1.5rem;
+
+  color: #005f56;
+
+  margin: 20px 20px 10px;
+}
+
+
+.campus-card p {
+  color: #526d67;
+
+  font-size: 0.95rem;
+
+  line-height: 1.7;
+
+  padding: 0 22px 28px;
+}
+
+
+/* Application Form */
+
+.apply-form {
+  width: 100%;
+  max-width: 550px;
+
+  margin: 40px auto;
+
+  padding: 35px;
+
+  background: white;
+
+  border-radius: 25px;
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.12);
+}
+
+
+.apply-form h2 {
+  color: #004d46;
+
+  margin-bottom: 25px;
+
+  font-size: 2rem;
+}
+
+
+.apply-form form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+
+.apply-form input,
+.apply-form select {
+  padding: 16px;
+
+  border: 1px solid #b6dcd6;
+
+  border-radius: 12px;
+
+  font-size: 1rem;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+
+.apply-form input:focus,
+.apply-form select:focus {
+  border-color: #00897b;
+
+  box-shadow:
+    0 0 10px rgba(0,137,123,0.25);
+}
+
+
+.apply-form button {
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 40px;
+
+  background: linear-gradient(
+    135deg,
+    #00695c,
+    #009688
+  );
+
+  color: white;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.apply-form button:hover {
+  transform: scale(1.03);
+}
+
+
+/* Success Message */
+
+.success-message {
+  max-width: 550px;
+
+  margin: 40px auto;
+
+  padding: 35px;
+
+  background: #e8fff7;
+
+  border-left: 6px solid #009688;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+.success-message h2 {
+  color: #005f56;
+
+  margin-bottom: 10px;
+}
+
+
+.success-message p {
+  color: #44635f;
+
+  line-height: 1.6;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .hero-container {
+    padding: 50px 5%;
+  }
+
+
+  .hero-container h1 {
+    font-size: 2.3rem;
+  }
+
+
+  .hero-container > p {
+    font-size: 1rem;
+  }
+
+
+  .campus-container {
+    grid-template-columns: 1fr;
+  }
+
+
+  .campus-image {
+    height: 200px;
+  }
+
+
+  .apply-form {
+    padding: 25px;
+  }
+
+}

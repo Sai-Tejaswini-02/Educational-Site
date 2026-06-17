@@ -1,0 +1,172 @@
+/* Header Container */
+
+.nav-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 80px;
+
+  background: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 40px;
+
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  z-index: 1000;
+}
+
+/* Top Navbar */
+
+.top-navbar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.top-navbar a {
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.top-navbar a:hover {
+  color: #2563eb;
+}
+
+/* Add logo before links */
+
+.top-navbar::before {
+  content: "ABC College";
+  font-size: 24px;
+  font-weight: 700;
+  color: #dc2626;
+  margin-right: 30px;
+}
+
+/* Second Navbar */
+
+.second-navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: transparent;
+  border: none;
+}
+
+/* Dropdown Buttons */
+
+.second-navbar button {
+  background: transparent;
+  border: none;
+  color: #1f2937;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.second-navbar button:hover {
+  color: #2563eb;
+}
+/* =========================
+   RESPONSIVE FIX
+========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .nav-container {
+    padding: 0 20px;
+    height: auto;
+    min-height: 70px;
+  }
+
+  .top-navbar {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .top-navbar::before {
+    font-size: 20px;
+    margin-right: 15px;
+  }
+
+  .top-navbar a {
+    font-size: 14px;
+  }
+
+  .second-navbar {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .second-navbar button {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .nav-container {
+    padding: 10px;
+    height: auto;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+  }
+
+  .top-navbar {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .top-navbar::before {
+    width: 100%;
+    text-align: center;
+    margin-right: 0;
+    margin-bottom: 5px;
+    font-size: 18px;
+  }
+
+  .top-navbar a {
+    font-size: 13px;
+  }
+
+  .second-navbar {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .second-navbar button {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+  .top-navbar::before {
+    font-size: 16px;
+  }
+
+  .top-navbar a,
+  .second-navbar button {
+    font-size: 12px;
+  }
+}

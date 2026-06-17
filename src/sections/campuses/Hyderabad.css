@@ -1,0 +1,371 @@
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --bg:#f4f7fb;
+  --surface:#fff;
+  --text:#0f172a;
+  --muted:#64748b;
+  --primary:#1d4ed8;
+  --radius:20px;
+  --shadow:0 12px 35px rgba(15,23,42,.08);
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+  font-family:"Poppins",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+}
+
+section{padding:90px 8%;}
+
+.hyd-hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 8%;
+  background:
+    linear-gradient(rgba(5,15,35,.75),rgba(5,15,35,.75)),
+    url("https://www.icfaiuniversity.in/assets/img/campuse-building/IFHE.jpg");
+  background-size:cover;
+  background-position:center;
+}
+
+.hyd-overlay{max-width:900px;color:#fff;}
+
+.hyd-badge{
+  display:inline-block;
+  padding:8px 18px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.15);
+  color:#fff;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-size:.8rem;
+}
+
+.hyd-hero h1{
+  margin:24px 0;
+  color:#fff;
+  font-size:clamp(3rem,7vw,5rem);
+  line-height:1.1;
+  text-shadow:0 4px 12px rgba(0,0,0,.5);
+}
+
+.hyd-hero p{
+  max-width:760px;
+  margin:auto;
+  color:rgba(255,255,255,.92);
+}
+
+.hyd-buttons{
+  margin-top:32px;
+  display:flex;
+  justify-content:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+
+.hyd-primary-btn,
+.hyd-secondary-btn{
+  padding:14px 30px;
+  border-radius:999px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.hyd-primary-btn{
+  background:var(--primary);
+  color:#fff;
+  border:none;
+}
+
+.hyd-secondary-btn{
+  background:transparent;
+  color:#fff;
+  border:1px solid rgba(255,255,255,.35);
+}
+
+.hyd-primary-btn:hover,
+.hyd-secondary-btn:hover{
+  transform:translateY(-3px);
+}
+
+.hyd-stats{
+  width:90%;
+  margin:-70px auto 0;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:24px;
+}
+
+.hyd-stat-card,
+.hyd-highlight-card,
+.corp-card{
+  background:#fff;
+  border-radius:20px;
+  box-shadow:var(--shadow);
+  padding:28px;
+}
+
+.hyd-stat-card{text-align:center;}
+
+.hyd-stat-card h2{color:var(--primary);}
+
+.hyd-split{
+  width:90%;
+  margin:70px auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:48px;
+  background:#fff;
+  border-radius:24px;
+  box-shadow:var(--shadow);
+  padding:48px;
+}
+
+.hyd-reverse .hyd-image{order:2;}
+
+.hyd-image{
+  overflow:hidden;
+  border-radius:18px;
+}
+
+.hyd-image img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  transition:.4s;
+}
+
+.hyd-image:hover img{transform:scale(1.05);}
+
+.hyd-small-title{
+  color:var(--primary);
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+.hyd-content h2{margin:12px 0 18px;font-size:2.2rem;}
+.hyd-content p{color:var(--muted);}
+.hyd-content ul{padding-left:20px;margin-top:20px;}
+
+.hyd-section h2,
+.hyd-video-section h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:2.4rem;
+}
+
+.hyd-highlight-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+.hyd-gallery{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.hyd-gallery-img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  border-radius:18px;
+}
+
+.hyd-video{
+  width:100%;
+  max-width:1200px;
+  height:600px;
+  display:block;
+  margin:auto;
+  border:none;
+  border-radius:20px;
+  box-shadow:var(--shadow);
+}
+
+.hyd-corporate{
+  width:90%;
+  margin:80px auto;
+  padding:60px;
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:40px;
+  border-radius:28px;
+  background:linear-gradient(135deg,#0f172a,#1e3a8a);
+  color:#fff;
+}
+
+.hyd-corporate .hyd-small-title{color:#93c5fd;}
+.hyd-corporate-content h2{color:#fff;font-size:2.7rem;}
+.hyd-corporate-content p{color:rgba(255,255,255,.88);}
+
+.hyd-corporate-cards{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.corp-card{
+  background:rgba(255,255,255,.12);
+  color:#fff;
+}
+
+.corp-card span{color:rgba(255,255,255,.85);}
+
+.hyd-cta{
+  width:90%;
+  margin:80px auto;
+  border-radius:28px;
+  background:linear-gradient(135deg,#2563eb,#0ea5e9);
+  text-align:center;
+  color:#fff;
+}
+
+.hyd-cta h2{font-size:2.6rem;}
+.hyd-cta p{max-width:700px;margin:auto;}
+
+@media(max-width:992px){
+  .hyd-stats,
+  .hyd-highlight-grid,
+  .hyd-gallery{
+    grid-template-columns:repeat(2,1fr);
+  }
+  .hyd-split,
+  .hyd-corporate{
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:768px){
+  .hyd-stats,
+  .hyd-highlight-grid,
+  .hyd-gallery{
+    grid-template-columns:1fr;
+  }
+  .hyd-video{height:320px;}
+  .hyd-image img{height:300px;}
+}
+
+/* =========================
+   EXTRA RESPONSIVE FIXES
+========================= */
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  section {
+    padding: 60px 5%;
+  }
+
+  .hyd-hero {
+    min-height: auto;
+    padding: 120px 5% 80px;
+  }
+
+  .hyd-hero h1 {
+    font-size: 2rem;
+  }
+
+  .hyd-hero p {
+    font-size: 0.95rem;
+  }
+
+  .hyd-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hyd-primary-btn,
+  .hyd-secondary-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .hyd-stats {
+    width: 100%;
+    margin-top: 30px;
+    gap: 15px;
+  }
+
+  .hyd-split {
+    width: 100%;
+    padding: 20px;
+    gap: 25px;
+  }
+
+  .hyd-content h2 {
+    font-size: 1.6rem;
+  }
+
+  .hyd-image img {
+    height: 220px;
+  }
+
+  .hyd-section h2,
+  .hyd-video-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .hyd-gallery-img {
+    height: 180px;
+  }
+
+  .hyd-video {
+    height: 220px;
+  }
+
+  .hyd-corporate {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .hyd-corporate-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .hyd-cta {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .hyd-cta h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+
+  .hyd-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hyd-content h2,
+  .hyd-corporate-content h2,
+  .hyd-cta h2 {
+    font-size: 1.4rem;
+  }
+
+  .hyd-video {
+    height: 180px;
+  }
+
+  .hyd-gallery-img {
+    height: 150px;
+  }
+}

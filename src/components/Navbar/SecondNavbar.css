@@ -1,0 +1,271 @@
+/* ===================================
+   SECOND NAVBAR
+=================================== */
+
+.second-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+
+  padding: 15px 25px;
+}
+
+
+/* ===================================
+   DROPDOWN CONTAINER
+=================================== */
+
+.dropdown {
+  position: relative;
+}
+
+
+/* ===================================
+   NAVIGATION BUTTONS
+=================================== */
+
+.second-navbar .dropdown > button {
+  background: transparent;
+  border: none;
+
+  padding: 10px 12px;
+
+  border-radius: 10px;
+
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  color: #0f172a;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.second-navbar .dropdown > button:hover {
+  color: #8b0000;
+  transform: translateY(-2px);
+}
+
+
+/* ===================================
+   DROPDOWN ARROW
+=================================== */
+
+.dropdown-arrow {
+  color: #0f172a;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  margin-left: 4px;
+
+  display: inline-block;
+
+  transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-arrow {
+  color: #8b0000;
+  transform: rotate(180deg);
+}
+
+
+/* ===================================
+   DROPDOWN PANEL
+=================================== */
+
+.dropdown-content {
+  position: absolute;
+
+  top: 130%;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  min-width: 250px;
+
+  background: #ffffff;
+
+  border-radius: 16px;
+
+  border: 1px solid #e5e7eb;
+
+  overflow: hidden;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: all 0.3s ease;
+
+  z-index: 1000;
+}
+
+.dropdown:hover .dropdown-content {
+  opacity: 1;
+  visibility: visible;
+  top: 115%;
+}
+
+
+/* ===================================
+   DROPDOWN ITEMS
+=================================== */
+
+.dropdown-content button {
+  width: 100%;
+
+  background: #ffffff;
+
+  border: none;
+
+  padding: 16px 20px;
+
+  text-align: left;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  color: #0f172a;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.dropdown-content button:not(:last-child) {
+  border-bottom: 1px solid #eef2f7;
+}
+
+
+/* HOVER */
+
+.dropdown-content button:hover {
+  padding-left: 28px;
+   background: #edfdf9;
+  color: #8b0000;
+  border-left: 4px solid #77d0c5;
+}
+
+
+/* CLICK PRESS */
+
+.dropdown-content button:active {
+  background: #6d0000;
+
+  color: #ffffff;
+
+  transform: scale(0.98);
+}
+
+
+/* SELECTED ITEM */
+
+.dropdown-content button.active {
+  background: #fde8e8;
+
+  color: #8b0000;
+
+  border-left: 5px solid #8b0000;
+
+  font-weight: 700;
+}
+
+
+/* FOCUS */
+
+.dropdown-content button:focus {
+  outline: none;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+/* Laptop */
+@media (max-width: 1024px) {
+  .second-navbar {
+    gap: 30px;
+    padding: 12px 20px;
+  }
+
+  .second-navbar .dropdown > button {
+    font-size: 1rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .second-navbar {
+    gap: 18px;
+    padding: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .second-navbar .dropdown > button {
+    font-size: 0.95rem;
+    padding: 8px 10px;
+  }
+
+  .dropdown-content {
+    min-width: 200px;
+  }
+
+  .dropdown-content button {
+    font-size: 0.95rem;
+    padding: 14px 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .second-navbar {
+    gap: 10px;
+    padding: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .second-navbar .dropdown > button {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .dropdown-content {
+    min-width: 180px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .dropdown-content button {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+  .second-navbar {
+    gap: 6px;
+  }
+
+  .second-navbar .dropdown > button {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+
+  .dropdown-content {
+    min-width: 160px;
+  }
+
+  .dropdown-content button {
+    font-size: 0.8rem;
+    padding: 10px;
+  }
+}

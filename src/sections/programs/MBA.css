@@ -1,0 +1,448 @@
+/* ===================================
+   MBA PAGE
+=================================== */
+
+.mba-container {
+  font-family: Arial, sans-serif;
+  color: #334155;
+  background: #f8fafc;
+}
+
+
+/* ===================================
+   HERO BANNER
+=================================== */
+
+.mba-banner {
+  min-height: 75vh;
+
+  background:
+    linear-gradient(
+      rgba(0, 33, 71, 0.72),
+      rgba(0, 33, 71, 0.72)
+    ),
+    url("https://upload.wikimedia.org/wikipedia/commons/1/15/ICFAI_Business_School%2C_Hyderabad.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 30px;
+}
+
+.mba-banner h1 {
+  font-size: 4rem;
+  font-weight: 800;
+
+  color: #ffffff;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+    0 4px 20px rgba(0,0,0,.35);
+}
+
+.mba-banner p {
+  max-width: 850px;
+
+  color: #f8fafc;
+
+  font-size: 1.25rem;
+
+  line-height: 1.8;
+}
+
+
+/* ===================================
+   BUTTONS
+=================================== */
+
+.mba-banner button,
+.mba-cta button {
+
+  margin-top: 30px;
+
+  padding: 15px 38px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    135deg,
+    #c28b00,
+    #e6a700
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all .3s ease;
+
+  box-shadow:
+    0 10px 25px rgba(194,139,0,.35);
+}
+
+.mba-banner button:hover,
+.mba-cta button:hover {
+
+  background: linear-gradient(
+    135deg,
+    #8b0000,
+    #a30000
+  );
+
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 15px 30px rgba(139,0,0,.3);
+}
+
+
+/* ===================================
+   CONTENT SECTIONS
+=================================== */
+
+.mba-section {
+
+  padding: 80px 10%;
+
+  text-align: center;
+}
+
+.mba-section:nth-child(even) {
+  background: #ffffff;
+}
+
+.mba-section:nth-child(odd) {
+  background: #f8fafc;
+}
+
+.mba-section h2 {
+
+  color: #002147;
+
+  font-size: 2.3rem;
+
+  font-weight: 800;
+
+  margin-bottom: 20px;
+}
+
+.mba-section h2::after {
+
+  content: "";
+
+  width: 80px;
+  height: 4px;
+
+  background: #c28b00;
+
+  display: block;
+
+  margin: 12px auto;
+
+  border-radius: 10px;
+}
+
+.mba-section p {
+
+  max-width: 900px;
+
+  margin: auto;
+
+  line-height: 1.9;
+
+  color: #475569;
+
+  font-size: 1.05rem;
+}
+
+
+/* ===================================
+   HIGHLIGHT CARDS
+=================================== */
+
+.highlight-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+
+  margin-top: 40px;
+}
+
+.highlight-card {
+
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  border-top: 5px solid #c28b00;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+  font-weight: 700;
+
+  color: #0f172a;
+
+  transition: .3s ease;
+}
+
+.highlight-card:hover {
+
+  transform: translateY(-8px);
+
+  border-top-color: #8b0000;
+
+  box-shadow:
+    0 18px 35px rgba(0,0,0,.12);
+}
+
+
+/* ===================================
+   SKILLS
+=================================== */
+
+.skills {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  margin-top: 30px;
+}
+
+.skills span {
+
+  background: #f4e7c1;
+
+  color: #002147;
+
+  padding: 12px 24px;
+
+  border-radius: 40px;
+
+  font-weight: 700;
+
+  transition: all .3s ease;
+}
+
+.skills span:hover {
+
+  background: #c28b00;
+
+  color: #ffffff;
+
+  transform: translateY(-3px);
+}
+
+
+/* ===================================
+   VIDEO
+=================================== */
+
+.mba-video {
+
+  width: 85%;
+
+  height: 500px;
+
+  border: none;
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,.15);
+}
+
+
+/* ===================================
+   CTA
+=================================== */
+
+.mba-cta {
+
+  padding: 90px 20px;
+
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #002147,
+    #003a70
+  );
+
+  color: white;
+}
+
+.mba-cta h2 {
+
+  font-size: 2.7rem;
+
+  margin-bottom: 20px;
+}
+
+.mba-cta p {
+
+  max-width: 700px;
+
+  margin: auto;
+
+  color: rgba(255,255,255,.9);
+
+  line-height: 1.8;
+
+  font-size: 1.1rem;
+}
+
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 768px) {
+
+  .mba-banner {
+    min-height: 60vh;
+  }
+
+  .mba-banner h1 {
+    font-size: 2.4rem;
+  }
+
+  .mba-banner p {
+    font-size: 1rem;
+  }
+
+  .mba-section {
+    padding: 60px 20px;
+  }
+
+  .mba-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .mba-video {
+    width: 100%;
+    height: 250px;
+  }
+
+  .mba-cta h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* =========================
+   EXTRA RESPONSIVE FIXES
+========================= */
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .mba-banner {
+    min-height: 55vh;
+    padding: 20px;
+  }
+
+  .mba-banner h1 {
+    font-size: 1.8rem;
+  }
+
+  .mba-banner p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .mba-banner button,
+  .mba-cta button {
+    width: 100%;
+    max-width: 280px;
+    padding: 12px 20px;
+  }
+
+  .mba-section {
+    padding: 50px 15px;
+  }
+
+  .mba-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .mba-section p {
+    font-size: 0.95rem;
+  }
+
+  .highlight-grid {
+    gap: 15px;
+  }
+
+  .highlight-card {
+    padding: 20px;
+  }
+
+  .skills span {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  .mba-video {
+    width: 100%;
+    height: 220px;
+  }
+
+  .mba-cta {
+    padding: 50px 15px;
+  }
+
+  .mba-cta h2 {
+    font-size: 1.5rem;
+  }
+
+  .mba-cta p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+
+  .mba-banner h1 {
+    font-size: 1.5rem;
+  }
+
+  .mba-section h2,
+  .mba-cta h2 {
+    font-size: 1.3rem;
+  }
+
+  .mba-banner p,
+  .mba-section p,
+  .mba-cta p {
+    font-size: 0.85rem;
+  }
+
+  .highlight-card {
+    padding: 15px;
+  }
+}

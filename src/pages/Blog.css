@@ -1,0 +1,555 @@
+.blog-container {
+  min-height: 100vh;
+  padding: 80px 5%;
+
+  background: linear-gradient(
+    135deg,
+    #fffef9,
+    #fef7dc,
+    #fdecc8
+  );
+
+  font-family: Arial, sans-serif;
+}
+
+
+/* Heading */
+
+.blog-title {
+  text-align: center;
+  color: #0f172a;
+
+  font-size: 3rem;
+  font-weight: 800;
+
+  margin-bottom: 15px;
+}
+
+
+.blog-subtitle {
+  text-align: center;
+  color: #475569;
+
+  font-size: 1.1rem;
+
+  margin-bottom: 50px;
+}
+
+
+/* Grid */
+
+.blog-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(320px, 1fr)
+  );
+
+  gap: 30px;
+
+  max-width: 1300px;
+
+  margin: auto;
+
+  align-items: start;   /* IMPORTANT FIX */
+}
+
+
+/* Cards */
+
+.blog-card {
+  position: relative;
+
+  background: #ffffff;
+
+  border-radius: 22px;
+
+  padding: 28px;
+
+  color: #0f172a;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.08);
+
+  transition: all 0.4s ease;
+
+  overflow: hidden;
+}
+
+
+/* Gold Top Border */
+
+.blog-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #d97706,
+    #f59e0b,
+    #fbbf24
+  );
+}
+
+
+/* Premium Hover */
+
+.blog-card:hover {
+
+  background: #fff8e1;
+
+  transform:
+    translateY(-10px);
+
+  border-color: #f59e0b;
+
+  box-shadow:
+    0 18px 40px rgba(217, 119, 6, 0.25);
+}
+
+
+/* Title */
+
+.blog-card h3 {
+  font-size: 1.5rem;
+
+  font-weight: 700;
+
+  margin-bottom: 15px;
+
+  color: #0f172a;
+}
+
+
+/* Description */
+
+.blog-card p {
+  color: #475569;
+
+  line-height: 1.7;
+
+  font-size: 1rem;
+}
+
+
+/* Button */
+
+.read-more-btn {
+
+  margin-top: 18px;
+
+  padding: 12px 18px;
+
+  width: 180px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #d97706,
+    #f59e0b
+  );
+
+  color: #ffffff;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+
+/* Button Hover */
+
+.read-more-btn:hover {
+
+  transform: scale(1.05);
+
+  box-shadow:
+    0 8px 20px rgba(217, 119, 6, 0.45);
+}
+
+
+/* Expanded Section */
+
+.blog-expanded {
+
+  margin-top: 20px;
+
+  padding-top: 18px;
+
+  border-top:
+    1px solid #e2e8f0;
+
+  animation: fade 0.4s ease;
+}
+
+
+@keyframes fade {
+
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Expanded Text */
+
+.blog-expanded p {
+  color: #334155;
+}
+
+
+.blog-expanded ul {
+  padding-left: 20px;
+
+  margin-top: 12px;
+}
+
+
+.blog-expanded li {
+
+  margin-bottom: 10px;
+
+  color: #475569;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .blog-container {
+    padding: 60px 20px;
+  }
+
+
+  .blog-title {
+    font-size: 2.2rem;
+  }
+
+
+  .blog-card {
+    padding: 22px;
+  }
+
+}
+
+
+
+/* ===================================
+   SIDE DRAWER
+=================================== */
+
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.4);
+
+  backdrop-filter: blur(3px);
+
+  z-index: 999;
+}
+
+
+/* Drawer */
+
+.blog-drawer {
+  position: fixed;
+
+  top: 0;
+  right: 0;
+
+  width: 450px;
+  max-width: 95%;
+
+  height: 100vh;
+
+  background: #ffffff;
+
+  padding: 40px;
+
+  overflow-y: auto;
+
+  z-index: 1000;
+
+  box-shadow:
+    -15px 0 40px rgba(0,0,0,.15);
+
+  animation: slideDrawer .35s ease;
+}
+
+
+/* Animation */
+
+@keyframes slideDrawer {
+
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+
+/* Close Button */
+
+.drawer-close {
+
+  position: absolute;
+
+  top: 20px;
+  right: 20px;
+
+  width: 42px;
+  height: 42px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #d97706,
+    #f59e0b
+  );
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+
+.drawer-close:hover {
+
+  transform: rotate(90deg);
+
+  box-shadow:
+    0 8px 20px rgba(217,119,6,.35);
+}
+
+
+/* Drawer Title */
+
+.blog-drawer h2 {
+
+  color: #0f172a;
+
+  font-size: 2rem;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  margin-bottom: 20px;
+
+  padding-right: 50px;
+}
+
+
+/* Description */
+
+.blog-drawer p {
+
+  color: #475569;
+
+  font-size: 1rem;
+
+  line-height: 1.9;
+
+  margin-bottom: 25px;
+}
+
+
+/* Points */
+
+.blog-drawer ul {
+
+  list-style: none;
+
+  padding: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+
+.blog-drawer li {
+
+  background: #fff7e6;
+
+  border-left: 4px solid #f59e0b;
+
+  padding: 14px 16px;
+
+  border-radius: 10px;
+
+  color: #334155;
+
+  line-height: 1.6;
+
+  transition: .3s;
+}
+
+
+.blog-drawer li:hover {
+
+  background: #fef3c7;
+
+  transform: translateX(5px);
+}
+
+
+/* Scrollbar */
+
+.blog-drawer::-webkit-scrollbar {
+  width: 8px;
+}
+
+.blog-drawer::-webkit-scrollbar-thumb {
+
+  background: #f59e0b;
+
+  border-radius: 20px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .blog-drawer {
+
+    width: 100%;
+
+    padding: 25px;
+  }
+
+  .blog-drawer h2 {
+
+    font-size: 1.5rem;
+  }
+
+}
+
+/* =========================
+   EXTRA RESPONSIVE FIXES
+========================= */
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .blog-container {
+    padding: 40px 15px;
+  }
+
+  .blog-title {
+    font-size: 1.8rem;
+  }
+
+  .blog-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .blog-card {
+    padding: 18px;
+  }
+
+  .blog-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .blog-card p {
+    font-size: 0.9rem;
+  }
+
+  .read-more-btn {
+    width: 100%;
+  }
+
+  .blog-drawer {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .blog-drawer h2 {
+    font-size: 1.3rem;
+    padding-right: 40px;
+  }
+
+  .blog-drawer p,
+  .blog-drawer li {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+
+  .blog-title {
+    font-size: 1.5rem;
+  }
+
+  .blog-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .blog-card {
+    padding: 15px;
+  }
+
+  .blog-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .read-more-btn {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+
+  .blog-drawer {
+    padding: 15px;
+  }
+
+  .blog-drawer h2 {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,463 @@
+/* Main Page */
+
+.contact-page {
+font-family: "Poppins", Arial, sans-serif;
+  background: #f4f7fb;
+  color: #222;
+}
+
+
+/* ========================
+   Header
+======================== */
+
+.contact-header {
+  background: linear-gradient(135deg, #001f3f, #003366);
+  color: white;
+  text-align: center;
+  padding: 90px 10% 100px;
+}
+
+
+.contact-header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  color:#d1d5db;
+}
+
+
+.contact-header p {
+
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #dfe8f3;
+}
+
+
+
+/* ========================
+   Support Cards
+======================== */
+
+.support-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 10%;
+  margin-top: -50px;
+  align-items: stretch;
+}
+
+.support-card {
+  flex: 1;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.10);
+  border-top: 5px solid #ffb000;
+  transition: 0.3s ease;
+}
+.support-card:hover {
+  transform: translateY(-6px);
+}
+
+
+.support-card h2 {
+  color: #002147;
+  margin-bottom: 15px;
+}
+
+
+.support-card p {
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+
+.support-card span {
+  display: block;
+  margin-top: 8px;
+  font-weight: 600;
+  color: #003366;
+}
+
+
+
+/* ========================
+   Quick Information
+======================== */
+
+.info-strip {
+  background: #002147;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 10%;
+  text-align: center;
+  gap: 20px;
+}
+
+
+.info-strip div {
+  font-size: 1rem;
+  flex: 1;
+}
+
+
+.info-strip strong {
+  color: #ffb000;
+}
+
+
+
+/* ========================
+   Form + Campus Directory
+======================== */
+
+.contact-main {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+
+  gap: 35px;
+
+  padding: 70px 10%;
+}
+
+
+/* Form */
+
+.contact-form-box {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+.contact-form-box h2 {
+  color: #002147;
+  margin-bottom: 25px;
+}
+
+
+.contact-form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form-box input,
+.contact-form-box select,
+.contact-form-box textarea {
+  padding: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: .3s;
+}
+
+.contact-form-box input:focus,
+.contact-form-box select:focus,
+.contact-form-box textarea:focus {
+
+  border-color: #003366;
+
+  box-shadow:
+    0 0 10px rgba(0,51,102,.3);
+}
+
+
+.contact-form-box textarea {
+ resize: vertical;
+}
+
+
+.contact-form-box button {
+  background: #002147;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 35px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.contact-form-box button:hover {
+  background: #003366;
+  transform: translateY(-3px);
+}
+
+
+
+/* ========================
+   Campus Directory
+======================== */
+
+.campus-directory {
+  background: #002147;
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.10);
+}
+
+.campus-directory h2 {
+
+  color: #ffb000;
+
+  margin-bottom: 25px;
+
+  text-align: center;
+}
+
+
+.campus-item {
+    border-bottom: 1px solid rgba(255,255,255,.2);
+  padding: 20px 0;
+}
+
+
+.campus-item:last-child {
+  border: none;
+}
+
+
+.campus-item h3 {
+  margin-bottom: 10px;
+  color:#d1d5db;
+}
+
+
+.campus-item p {
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+
+
+/* ========================
+   Bottom CTA
+======================== */
+
+.contact-cta {
+  background: linear-gradient(
+    135deg,
+    #001f3f,
+    #003366
+  );
+  color: white;
+  text-align: center;
+  padding: 55px 10%;
+}
+.contact-cta h2 {
+  font-size: 2.3rem;
+  margin-bottom: 0;
+  color: #ffffff;
+  font-weight: 700;
+}
+.contact-cta button {
+
+  background: #ffb000;
+
+  color: #002147;
+
+  border: none;
+
+  padding: 15px 35px;
+
+  border-radius: 35px;
+
+  font-size: 1rem;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+
+.contact-cta button:hover {
+
+  background: white;
+
+  transform: scale(1.05);
+}
+
+
+
+/* ========================
+   Responsive
+======================== */
+
+@media(max-width: 768px) {
+
+
+  .contact-header h1 {
+    font-size: 2rem;
+  }
+
+
+  .contact-header p {
+    width: 95%;
+    font-size: 1rem;
+  }
+
+
+  .support-section {
+
+    flex-direction: column;
+
+    margin-top: 0;
+  }
+
+
+  .info-strip {
+
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+
+  .contact-main {
+
+    grid-template-columns: 1fr;
+  }
+
+
+  .contact-form-box,
+  .campus-directory {
+
+    padding: 25px;
+  }
+
+
+  .contact-cta h2 {
+
+    font-size: 1.5rem;
+  }
+
+}
+
+/* =========================
+   EXTRA RESPONSIVE FIXES
+========================= */
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .contact-header {
+    padding: 60px 5%;
+  }
+
+  .contact-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .contact-header p {
+    font-size: 0.95rem;
+  }
+
+  .support-section {
+    padding: 40px 5%;
+    gap: 20px;
+  }
+
+  .support-card {
+    padding: 20px;
+  }
+
+  .support-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .info-strip {
+    padding: 20px 5%;
+  }
+
+  .info-strip div {
+    font-size: 0.9rem;
+  }
+
+  .contact-main {
+    padding: 40px 5%;
+    gap: 20px;
+  }
+
+  .contact-form-box,
+  .campus-directory {
+    padding: 20px;
+  }
+
+  .contact-form-box h2,
+  .campus-directory h2 {
+    font-size: 1.4rem;
+  }
+
+  .contact-form-box input,
+  .contact-form-box select,
+  .contact-form-box textarea {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+
+  .contact-form-box button {
+    padding: 12px;
+  }
+
+  .campus-item h3 {
+    font-size: 1.1rem;
+  }
+
+  .campus-item p {
+    font-size: 0.9rem;
+  }
+
+  .contact-cta {
+    padding: 40px 5%;
+  }
+
+  .contact-cta h2 {
+    font-size: 1.4rem;
+  }
+
+  .contact-cta button {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+
+  .contact-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .contact-header p {
+    font-size: 0.85rem;
+  }
+
+  .contact-form-box h2,
+  .campus-directory h2,
+  .contact-cta h2 {
+    font-size: 1.2rem;
+  }
+
+  .support-card h2 {
+    font-size: 1.1rem;
+  }
+
+  .campus-item h3 {
+    font-size: 1rem;
+  }
+}

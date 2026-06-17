@@ -1,0 +1,401 @@
+/* PAGE BACKGROUND */
+
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 60px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #f8fafc,
+    #eff6ff,
+    #dbeafe
+  );
+
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+/* MAIN WRAPPER */
+
+.login-overlay {
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 60px;
+}
+
+
+/* LEFT SIDE */
+
+.login-left {
+  flex: 1;
+}
+
+.login-left h1 {
+  font-size: 4rem;
+  font-weight: 800;
+
+  color: #1e293b;
+
+  margin-bottom: 15px;
+}
+
+.login-left > p {
+  font-size: 1.2rem;
+
+  color: #64748b;
+
+  margin-bottom: 30px;
+}
+
+
+/* INFO BOX */
+
+.login-info {
+  background: rgba(255,255,255,0.85);
+
+  padding: 28px;
+
+  border-radius: 20px;
+
+  border: 1px solid #dbeafe;
+
+  box-shadow: 0 10px 30px rgba(37,99,235,.08);
+}
+
+.login-info h3 {
+  color: #2563eb;
+
+  margin-bottom: 10px;
+
+  font-size: 1.4rem;
+}
+
+.login-info p {
+  color: #475569;
+
+  line-height: 1.7;
+}
+
+
+/* RIGHT SIDE */
+
+.login-right {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+}
+
+
+/* LOGIN CARD */
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+
+  background: #ffffff;
+
+  padding: 35px;
+
+  border-radius: 28px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 20px 50px rgba(37,99,235,.12);
+
+  transition: 0.4s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-6px);
+}
+
+
+/* TITLE */
+
+.login-card h2 {
+  text-align: center;
+
+  font-size: 2rem;
+
+  color: #1e293b;
+
+  margin-bottom: 20px;
+}
+
+
+/* ROLE BUTTONS */
+
+.role-switch {
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+.role-switch button {
+  flex: 1;
+
+  padding: 12px;
+
+  border: 1px solid #dbeafe;
+
+  border-radius: 12px;
+
+  background: #f8fafc;
+
+  color: #475569;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: .3s;
+}
+
+.role-switch button:hover {
+  background: #eff6ff;
+}
+
+.role-switch button.active {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color: white;
+
+  border: none;
+}
+
+
+/* INPUTS */
+
+.login-card input {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 14px;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 12px;
+
+  font-size: 15px;
+
+  background: #ffffff;
+
+  transition: .3s;
+}
+
+.login-card input:focus {
+  outline: none;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 4px rgba(37,99,235,.15);
+}
+
+
+/* LOGIN BUTTON */
+
+.login-btn {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(37,99,235,.25);
+}
+
+
+/* LINKS */
+
+.login-links {
+  margin-top: 18px;
+
+  text-align: center;
+}
+
+.link-text {
+  color: #2563eb;
+
+  font-size: 14px;
+
+  margin: 8px 0;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.link-text:hover {
+  color: #1d4ed8;
+}
+
+
+/* MESSAGE */
+
+.login-message {
+  margin-top: 18px;
+
+  padding: 12px;
+
+  border-radius: 12px;
+
+  background: #eff6ff;
+
+  border-left: 4px solid #2563eb;
+
+  color: #1e40af;
+
+  font-weight: 600;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .login-overlay {
+    flex-direction: column;
+  }
+
+  .login-left {
+    text-align: center;
+  }
+
+  .login-left h1 {
+    font-size: 3rem;
+  }
+}
+
+/* =========================
+   EXTRA RESPONSIVE FIXES
+========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .login-page {
+    padding: 40px 15px;
+  }
+
+  .login-overlay {
+    gap: 30px;
+  }
+
+  .login-left h1 {
+    font-size: 2.5rem;
+  }
+
+  .login-left > p {
+    font-size: 1rem;
+  }
+
+  .login-card {
+    max-width: 100%;
+    padding: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .login-page {
+    padding: 30px 10px;
+  }
+
+  .login-left h1 {
+    font-size: 2rem;
+  }
+
+  .login-left > p {
+    font-size: 0.95rem;
+  }
+
+  .login-info {
+    padding: 20px;
+  }
+
+  .login-info h3 {
+    font-size: 1.1rem;
+  }
+
+  .login-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .login-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .role-switch {
+    flex-direction: column;
+  }
+
+  .login-card input,
+  .login-btn {
+    padding: 12px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 320px) {
+
+  .login-left h1 {
+    font-size: 1.7rem;
+  }
+
+  .login-card {
+    padding: 15px;
+  }
+
+  .login-card h2 {
+    font-size: 1.3rem;
+  }
+
+  .login-card input,
+  .login-btn {
+    font-size: 14px;
+  }
+}
